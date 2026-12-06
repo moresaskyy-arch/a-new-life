@@ -1,0 +1,28 @@
+# Unreal assets and maps belong outside this Git repository.
+**/Content/
+*.uasset
+*.umap
+*.ubulk
+*.uexp
+*.uptnl
+
+# Unreal build output and local state.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.pak
+*.ucas
+*.utoc
+*.sln
+.vs/
+.idea/
+
+# Local credentials and machine-specific settings.
+.env
+.env.*
+!.env.example
+.p4config
+.p4tickets
+*.pem
+*.key
